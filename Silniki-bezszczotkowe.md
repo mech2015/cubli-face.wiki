@@ -23,9 +23,13 @@ Regulację prędkości obrotowej można uzyskać poprzez regulację prądu uzwoj
 ![](images/pwm.gif)
 
 ### Kąt wyprzedzenia
-Przy dostatecznie wysokich obrotach BLDC siła elektromotoryczna powstająca na uzwojeniach (Back-EMF) jest zbliżona do napięcia zasilania tych uzwojeń. Prąd płynący przez uzwojenia jest stosunkowo niski, a co za tym idzie moment obrotowy jest również niski. Zabieg, jaki można tutaj wykonać, to wyprzedzenie w czasie komutacji uzwojeń względem przebiegu wynikającego z danej pozycji rotora. W ten sposób można zwiększać prąd płynący przez uzwojenia, a co za tym idzie oddziaływania elektromagnetyczne rotor-stator i moment obrotowy.
+Przy dostatecznie wysokich obrotach BLDC siła elektromotoryczna powstająca na uzwojeniach (Back-EMF) jest zbliżona do napięcia zasilania tych uzwojeń. Prąd płynący przez uzwojenia jest stosunkowo niski, a co za tym idzie moment obrotowy jest również niski.
 
 ![](images/high-speed-current.png)
+
+Zabieg, jaki można tutaj wykonać, to wyprzedzenie w czasie komutacji uzwojeń względem przebiegu wynikającego z danej pozycji rotora. W ten sposób można zwiększać prąd płynący przez uzwojenia, a co za tym idzie oddziaływania elektromagnetyczne rotor-stator, a więc i moment obrotowy.
+
+![](images/torque-advance.png)
 
 Warto zauważyć, iż mowa tutaj o zwiększaniu i tak wysokich prądów uzwojeń, co nieuchronnie niesie za sobą straty mocy w postaci ciepła, a dalej możliwości uszkodzenia elektrycznego i mechanicznego silnika (zmiany własności fizycznych materiałów tworzących rotor, stator i łożyska - w tym uszkodzenie izolacji uzwojeń, wyparowanie smaru łożysk, rozmagnesowanie magnesów stałych).
 
@@ -39,5 +43,6 @@ Sterowniki modelarskie standardowo pozwalają na ustawienie kąta wyprzedzenia k
 
 [Sensorless Trapezoidal Control of BLDC Motors](http://www.ti.com/lit/an/sprabq7/sprabq7.pdf) - BLDC w zamkniętej pętli sterowania prędkości obrotowej i prądu, Back-EMF, przebiegi, PID
 
-### Podsumowanie
+[Brushless DC Motor Performance Improvement through Switch-on and Switch-off Angles Control](http://www.sdaengineering.com/MEPCON10/Papers/285.pdf) - analiza kąta wyprzedzenia, przemawiające wykresy
 
+### Podsumowanie
