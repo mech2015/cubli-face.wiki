@@ -1,5 +1,4 @@
 ### Anatomia
-
 Silnik bezszczotkowy (BLDC) posiada rotor ze stałymi magnesami i stator z uzwojeniami. Najpopularniejszym układem jest wielokrotność układu gwiazdy trzech obwodów.
 
 ![](images/an857-diagram.png)
@@ -14,16 +13,23 @@ Droższe BLDC posiadają [Hallotrony](http://pl.wikipedia.org/wiki/Hallotron) do
 ![](images/4-pole-bldc-motor021804.gif)
 
 ### Sterowanie bezsensorowe
-Tańsze BLDC nie posiadają Hallotronów, a sterowanie oparte jest od siłę elektromotoryczną wytworzoną na uzwojeniach przez silnik w wyniku obrotu (Back-EMF) - silnik działa jako prądnica.
+Tańsze BLDC nie posiadają Hallotronów, a sterowanie oparte jest od siłę elektromotoryczną wytworzoną na uzwojeniach przez silnik w wyniku obrotu (Back-EMF) - silnik działa jako prądnica. Warto zauważyć, że mierzalny Back-EMF pojawia się dopiero przy pewnych obrotach, stąd niezbędna jest procedura rozruchowa, która w pierwszym kroku ustawia rotor w pozycji początkowej, a następnie na ślepo wysterowuje go aż do uzyskania dostatecznego sprzężenia zwrotnego (Back-EMF).
 
 ![](images/back-emf.png)
 
 ### Prędkość
-Regulację prędkości obrotowej najprościej można uzyskać poprzez kluczowanie napięcia uzwojeń w PWM.
+Regulację prędkości obrotowej można uzyskać poprzez regulację prądu uzwojeń. Najczęściej stosowaną metodą regulacji obrotów w sterownikach modelarskich i przemysłowych jest PWM kluczowania zasilania uzwojeń.
 
 ![](images/pwm.gif)
 
 ### Kąt wyprzedzenia
+Przy dostatecznie wysokich obrotach BLDC siła elektromotoryczna powstająca na uzwojeniach (Back-EMF) jest zbliżona do napięcia zasilania tych uzwojeń. Prąd płynący przez uzwojenia jest stosunkowo niski, a co za tym idzie moment obrotowy jest również niski. Zabieg, jaki można tutaj wykonać, to wyprzedzenie w czasie komutacji uzwojeń względem przebiegu wynikającego z danej pozycji rotora. W ten sposób można zwiększać prąd płynący przez uzwojenia, a co za tym idzie oddziaływania elektromagnetyczne rotor-stator i moment obrotowy.
+
+![](images/high-speed-current.png)
+
+Warto zauważyć, iż mowa tutaj o zwiększaniu i tak wysokich prądów uzwojeń, co nieuchronnie niesie za sobą straty mocy w postaci ciepła, a dalej możliwości uszkodzenia elektrycznego i mechanicznego silnika (zmiany własności fizycznych materiałów tworzących rotor, stator i łożyska - w tym uszkodzenie izolacji uzwojeń, wyparowanie smaru łożysk, rozmagnesowanie magnesów stałych).
+
+Sterowniki modelarskie standardowo pozwalają na ustawienie kąta wyprzedzenia komutacji.
 
 ### Odnośniki
 
@@ -31,6 +37,7 @@ Regulację prędkości obrotowej najprościej można uzyskać poprzez kluczowani
 
 [AN857 - Brushless DC Motor Control Made Easy](http://ww1.microchip.com/downloads/en/appnotes/00857a.pdf) - podstawy sterowania silnika bezszczotkowego z hallotronami wraz z kodem źródłowym
 
-[Sensorless Trapezoidal Control of BLDC Motors](http://www.ti.com/lit/an/sprabq7/sprabq7.pdf) - sterowanie BLDC w zamkniętej pętli sterowania prędkości obrotowej i prądu, Back-EMF, przebiegi, PID
+[Sensorless Trapezoidal Control of BLDC Motors](http://www.ti.com/lit/an/sprabq7/sprabq7.pdf) - BLDC w zamkniętej pętli sterowania prędkości obrotowej i prądu, Back-EMF, przebiegi, PID
 
 ### Podsumowanie
+
