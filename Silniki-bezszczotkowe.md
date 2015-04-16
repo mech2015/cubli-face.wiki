@@ -8,12 +8,12 @@ Przykładem silnika BLDC jest silnik ze stacji dyskietek - poniżej z podpisanym
 ![](images/silnik-bldc-stacji-dyskietek.jpg)
 
 ### Sterowanie sensorowe
-Droższe BLDC posiadają [Hallotrony](http://pl.wikipedia.org/wiki/Hallotron) dostarczające informacje o położeniu rotora. Sterowanie sensorowe polega na wysterowaniu uzwojeń w funkcji położenia rotora wskazanej przez Hallotrony.
+Droższe BLDC posiadają [hallotrony](http://pl.wikipedia.org/wiki/Hallotron) dostarczające informacje o położeniu rotora. Sterowanie sensorowe polega na wysterowaniu uzwojeń w funkcji położenia rotora wskazanej przez hallotrony.
 
 ![](images/4-pole-bldc-motor021804.gif)
 
 ### Sterowanie bezsensorowe
-Tańsze BLDC nie posiadają Hallotronów, a sterowanie oparte jest o siłę elektromotoryczną wytworzoną na uzwojeniach przez silnik w wyniku obrotu (Back-EMF) - silnik działa jako prądnica. Warto zauważyć, że mierzalny Back-EMF pojawia się dopiero przy pewnych obrotach, stąd niezbędna jest procedura rozruchowa, która w pierwszym kroku ustawia rotor w pozycji początkowej, a następnie na ślepo wysterowuje go aż do uzyskania dostatecznego sprzężenia zwrotnego (Back-EMF).
+Tańsze BLDC nie posiadają hallotronów, a sterowanie oparte jest o siłę elektromotoryczną wytworzoną na uzwojeniach przez silnik w wyniku obrotu (Back-EMF) - silnik działa jako prądnica. Warto zauważyć, że mierzalny Back-EMF pojawia się dopiero przy pewnych obrotach, stąd niezbędna jest procedura rozruchowa, która w pierwszym kroku ustawia rotor w pozycji początkowej, a następnie na ślepo wysterowuje go aż do uzyskania dostatecznego sprzężenia zwrotnego (Back-EMF).
 
 ![](images/back-emf.png)
 
