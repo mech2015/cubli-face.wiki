@@ -36,7 +36,6 @@ Warto zauważyć, iż mowa tutaj o zwiększaniu i tak wysokich prądów uzwojeń
 Sterowniki modelarskie standardowo pozwalają na ustawienie kąta wyprzedzenia komutacji.
 
 ### Odnośniki
-
 [Mikrokontrolery - Jak zacząć? - Silnik BLDC](http://mikrokontrolery.blogspot.com/2011/03/silnik-bldc-spis-tresci.html) - przystępny cykl artykułów o sterowaniu silników bezszczotkowych, w tym o recyclingu silników ze stacji dyskietek
 
 [AN857 - Brushless DC Motor Control Made Easy](http://ww1.microchip.com/downloads/en/appnotes/00857a.pdf) - podstawy sterowania silnika bezszczotkowego z hallotronami wraz z kodem źródłowym
@@ -45,4 +44,5 @@ Sterowniki modelarskie standardowo pozwalają na ustawienie kąta wyprzedzenia k
 
 [Brushless DC Motor Performance Improvement through Switch-on and Switch-off Angles Control](http://www.sdaengineering.com/MEPCON10/Papers/285.pdf) - analiza kąta wyprzedzenia, przemawiające wykresy
 
-### Podsumowanie
+### Podsumowanie dla Cubli
+Projekt Cubli wymaga, aby napęd umożliwiał zarówno obrót koła zamachowego z prędkością nie wyższą niż kilkadziesiąt RPM do balansowania, jak i rozkręcenie koła zamachowego do kilku tysięcy RPM w celu odzyskania momentu do poderwania całej konstrukcji i ustawienia jej na krawędzi. Na polskim rynku dostępny jest pełen wachlarz modeli BLDC, a najtańsze to wysokoobrotowe silniki bezsensorowe + sterowniki do napędu śmigieł modeli latających, które nie umożliwiają pracy na niskich obrotach. Najbardziej użytecznymi w projekcie są silniki sensorowe, które nie stwarzają problemów przy niskich obrotach, przy czym ze względów ekonomicznych ich zastosowanie może nie być uzasadnione. Kwestię regulacji kąta wyprzedzenia komutacji można całkowicie pominąć.
