@@ -46,5 +46,17 @@ Sterowniki modelarskie standardowo pozwalają na ustawienie kąta wyprzedzenia k
 
 [Sensorless BLDC Control with Back-EMF Filtering Using a Majority Function](http://ww1.microchip.com/downloads/en/AppNotes/01160b.pdf) - poza szczególną metodą dobry ogólny opis sterowania przy Back-EMF, rozruch silnika
 
-### Podsumowanie dla Cubli
+### Słowniczek modelarski
+ESC (Electronic Speed Controller) - sterownik (mikroprocesor, falownik, jakieś sprzężenie zwrotne), zasilany pakietem akumulatorów o wyższym napięciu, np. 12V
+
+BEC (Battery Eliminator Circuit) - sterownik posiada wbudowany dodatkowy stabilizator 5V do zasilania innych komponentów modelu RC (np. odbiornika radiowego, serwomechanizmów)
+
+UBEC (Ultimate Battery Eliminator Circuit) - nazwa marketingowa - "lepszy BEC" lub SBEC
+
+SBEC (Switching Battery Eliminator Circuit) - BEC z przetwornicą impulsową obniżającą napięcie w stabilizatorze zamiast elementami liniowymi
+
+OPTO - wejścia sterownika są optoizolowane
+
+### Kontekst Cubli
 Projekt Cubli wymaga, aby napęd umożliwiał zarówno obrót koła zamachowego z prędkością nie wyższą niż kilkadziesiąt RPM do balansowania, jak i rozkręcenie koła zamachowego do kilku tysięcy RPM w celu odzyskania momentu do poderwania całej konstrukcji i ustawienia jej na krawędzi. Na polskim rynku dostępny jest pełen wachlarz modeli BLDC, a najtańsze to wysokoobrotowe silniki bezsensorowe + sterowniki do napędu śmigieł modeli latających, które nie umożliwiają pracy na niskich obrotach. Najbardziej użytecznymi w projekcie są silniki sensorowe, które nie stwarzają problemów przy niskich obrotach, przy czym ze względów ekonomicznych ich zastosowanie może nie być uzasadnione. Kwestię regulacji kąta wyprzedzenia komutacji można całkowicie pominąć.
+
